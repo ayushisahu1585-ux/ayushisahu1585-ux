@@ -2,7 +2,7 @@
 
 ## Hi, I'm a B.Tech Student 👋
 
-#####I'm currently learning software development,
+I'm currently learning software development,
 data structures and algorithms, and AI/ML.
 
 ### 💻 Technologies I'm Learning
