@@ -17,12 +17,7 @@ data structures and algorithms, and AI/ML.
 - Data Structures and Algorithms
 - Backend Development
 - Full-Stack Development
-- Artificial Intelligence
-
-### 📌 Featured Projects
-- ServiceConnect – Coming Soon
-- CareerLens – Coming Soon
-- LinkFlow – Coming Soon
+- Artificial Intelligenc
 
 ### 🎯 My Goal
 To become a skilled software engineer
